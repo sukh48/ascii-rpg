@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCII RPG</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas" width="1280" height="720"></canvas>
+        <div id="hud">
+            <span id="hud-hp"></span>
+            <span id="hud-atk"></span>
+            <span id="hud-def"></span>
+            <span id="hud-gold"></span>
+        </div>
+        <div id="message-log"></div>
+        <div id="main-menu" tabindex="0">
+            <div class="overlay"></div>
+            <div class="menu-content">
+                <div class="menu-title">ASCII ROGUE RPG</div>
+                <div class="menu-subtitle">A dungeon crawler adventure</div>
+                <div class="menu-items">
+                    <div class="menu-item selected" data-index="0">New Game</div>
+                    <div class="menu-item" data-index="1">Controls</div>
+                    <div class="menu-item" data-index="2">Quit</div>
+                </div>
+            </div>
+        </div>
+        <div id="controls-screen" class="hidden" tabindex="0">
+            <div class="overlay"></div>
+            <div class="controls-content">
+                <div class="controls-title">CONTROLS</div>
+                <div class="controls-list">
+                    <div class="control-row"><span class="key">WASD</span> / <span class="key">Arrow Keys</span>  Move</div>
+                    <div class="control-row"><span class="key">Space</span>  Shoot projectile</div>
+                    <div class="control-row"><span class="key">ESC</span>  Return to menu</div>
+                </div>
+                <div class="controls-back">Press ESC to go back</div>
+            </div>
+        </div>
+        <div id="game-over" class="hidden" tabindex="0">
+            <div class="overlay"></div>
+            <div class="game-over-text">YOU DIED</div>
+            <div class="game-over-sub">Press any key to restart</div>
+        </div>
+    </div>
+    <script type="module" src="/static/js/main.js"></script>
+</body>
+</html>
